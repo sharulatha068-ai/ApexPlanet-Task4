@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>NeonTech Store</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+<!-- LOGIN -->
+<div id="loginPage" class="login">
+    <h2>Login to NeonTech ⚡</h2>
+    <input type="text" id="username" placeholder="Username">
+    <input type="password" id="password" placeholder="Password">
+    <button onclick="login()">Login</button>
+</div>
+
+<!-- MAIN SITE -->
+<div id="mainSite" style="display:none;">
+
+<header>
+    <h1>⚡ NeonTech</h1>
+    <div class="cart">🛒 <span id="cartCount">0</span></div>
+</header>
+
+<!-- CONTINUOUS SLIDER -->
+<section class="slider">
+    <div class="slides">
+        <img src="smartwatch.avif">
+        <img src="earbuds.jpg">
+        <img src="laptop.avif">
+        <img src="smartwatch.avif">
+        <img src="earbuds.jpg">
+        <img src="laptop.avif">
+    </div>
+</section>
+
+<!-- HERO -->
+<section class="hero">
+    <h2>Future of Technology</h2>
+    <p>Explore the latest gadgets</p>
+    <button onclick="scrollToProducts()">Explore</button>
+</section>
+
+<!-- PRODUCTS -->
+<section id="products" class="products">
+
+    <div class="card">
+        <img src="smartwatch.avif">
+        <h3>Smartwatch</h3>
+        <button onclick="addToCart()">Add to Cart</button>
+        <button onclick="buyNow('Smartwatch')">Buy Now</button>
+    </div>
+
+    <div class="card">
+        <img src="earbuds.jpg">
+        <h3>Earbuds</h3>
+        <button onclick="addToCart()">Add to Cart</button>
+        <button onclick="buyNow('Earbuds')">Buy Now</button>
+    </div>
+
+    <div class="card">
+        <img src="laptop.avif">
+        <h3>Laptop</h3>
+        <button onclick="addToCart()">Add to Cart</button>
+        <button onclick="buyNow('Laptop')">Buy Now</button>
+    </div>
+
+</section>
+
+</div>
+
+<script src="script.js"></script>
+
+</body>
+</html>

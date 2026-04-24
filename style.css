@@ -1,0 +1,121 @@
+body {
+    margin: 0;
+    font-family: 'Segoe UI';
+    background: #0a0a0a;
+    color: white;
+}
+
+/* LOGIN */
+.login {
+    height: 100vh;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    background: black;
+}
+
+.login input {
+    margin: 10px;
+    padding: 10px;
+    width: 200px;
+}
+
+.login button {
+    padding: 10px;
+    background: #00f7ff;
+    border: none;
+    cursor: pointer;
+}
+
+/* HEADER */
+header {
+    display: flex;
+    justify-content: space-between;
+    padding: 20px;
+    background: black;
+}
+
+/* SLIDER */
+.slider {
+    overflow: hidden;
+}
+
+.slides {
+    display: flex;
+    width: 200%;
+    animation: slide 15s linear infinite;
+}
+
+.slides img {
+    width: 300px;
+    height: 200px;
+    margin: 10px;
+    object-fit: contain;
+}
+
+/* CONTINUOUS MOVE */
+@keyframes slide {
+    from { transform: translateX(0); }
+    to { transform: translateX(-50%); }
+}
+
+/* HERO */
+.hero {
+    text-align: center;
+    padding: 50px;
+}
+
+.hero button {
+    padding: 10px 20px;
+    background: #00f7ff;
+    border: none;
+    cursor: pointer;
+}
+
+/* PRODUCTS */
+.products {
+    display: flex;
+    justify-content: center;
+    gap: 20px;
+    padding: 40px;
+}
+
+/* CARD */
+.card {
+    background: #1a1a1a;
+    padding: 20px;
+    border-radius: 15px;
+    text-align: center;
+}
+
+.card img {
+    width: 100%;
+    max-height: 180px;
+    object-fit: contain;
+    border-radius: 10px;
+}
+
+/* BUTTONS */
+.card button {
+    margin: 5px;
+    padding: 8px 12px;
+    border-radius: 8px;
+    border: none;
+    cursor: pointer;
+}
+
+.card button:first-of-type {
+    background: #00f7ff;
+}
+
+.card button:last-of-type {
+    background: #22c55e;
+}
+
+/* CART */
+.cart {
+    background: #00f7ff;
+    padding: 10px;
+    border-radius: 10px;
+}
